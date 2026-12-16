@@ -1,0 +1,11 @@
+[build]
+  command = "rm -rf dist && mkdir -p dist && cp -R frontend dist/ && cp -R --parents backend/*/build/web dist/"
+  publish = "dist"
+
+[build.processing.html]
+  pretty_urls = false
+
+[[redirects]]
+  from = "/"
+  to = "/frontend/"
+  status = 302
